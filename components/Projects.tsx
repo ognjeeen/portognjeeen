@@ -120,7 +120,7 @@ const bills: Bill[] = [
     name: 'MonoCode',
     subtitle: 'A supporting role in open source',
     title: <>Mono<br />Code</>,
-    tagline: 'Your coding agents. One desktop.',
+    tagline: <>Your coding agents.<br />One desktop.</>,
     emblem: (
       <svg className="emblem" viewBox="0 0 100 100" fill="none" stroke="currentColor" strokeWidth="11" aria-hidden="true">
         <path d="m14 22 30 28-30 28M54 80h34" />
@@ -139,7 +139,7 @@ const bills: Bill[] = [
     name: 'Cold Relay',
     subtitle: 'In development',
     title: <>Cold<br />Relay</>,
-    tagline: 'Hold the line. Wave after wave.',
+    tagline: <>Hold the line.<br />Wave after wave.</>,
     emblem: (
       <svg className="emblem" viewBox="0 0 100 100" fill="none" stroke="currentColor" strokeWidth="8" aria-hidden="true">
         <circle cx="50" cy="50" r="8" fill="currentColor" />
@@ -308,7 +308,7 @@ export default function Projects() {
           <div className="film-track">
             <div className="film-cell film-cell-blank">Start</div>
             {earlierProjects.map((project, index) => (
-              <div className={`film-cell ${project.image ? '' : 'film-cell-blank'}`} key={project.name}>
+              <div className={`film-cell ${project.image ? '' : 'film-cell-blank film-cell-title'}`} key={project.name}>
                 {project.image
                   ? <Image src={project.image} alt="" fill sizes="(max-width: 650px) 220px, 330px" />
                   : project.name}

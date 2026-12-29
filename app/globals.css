@@ -140,7 +140,7 @@ svg { display: block; }
 /* Also on the bill: small posters for contributions and work in progress */
 .also-showing { padding-bottom: clamp(80px, 10vw, 140px); }
 .bill-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: clamp(40px, 5vw, 56px); }
-.bill { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 28px; align-items: center; }
+.bill { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 28px; align-items: start; }
 .poster-small { padding: 16px; border-width: 8px; }
 .poster-small .poster-tagline { font-size: 14px; }
 .poster-small .poster-title { font-size: 62px; }
@@ -157,7 +157,8 @@ svg { display: block; }
 .film-cell img { object-fit: cover; object-position: top; filter: saturate(.5) sepia(.15); transition: filter .4s, scale .6s; }
 .film-cell:hover img { filter: none; scale: 1.04; }
 .film-cell-blank { display: grid; place-items: center; font: 700 22px var(--tile); color: #4a3a4f; letter-spacing: .2em; text-transform: uppercase; }
-.frame-number { position: absolute; left: 8px; bottom: 6px; font: 11px var(--type); color: #fff; background: #0009; padding: 1px 5px; }
+.film-cell-title { color: var(--mute); }
+.frame-number { position: absolute; left: 8px; bottom: 6px; font: 11px var(--type); letter-spacing: 0; color: #fff; background: #0009; padding: 1px 5px; }
 .archive-list { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px; margin-top: 30px; }
 .archive-item { display: grid; gap: 8px; align-content: start; min-width: 0; }
 .frame-number-label { font: 12px var(--type); color: var(--mute); }
