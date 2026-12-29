@@ -14,7 +14,7 @@ type Feature = {
   subtitle: string;
   title: ReactNode;
   tagline: ReactNode;
-  emblem: ReactNode;
+  emblem?: ReactNode;
   image: StaticImageData;
   alt: string;
   still: string;
@@ -30,17 +30,13 @@ const features: Feature[] = [
     id: 'edefyn',
     name: 'Edefyn',
     subtitle: 'Gaming news, followed as stories',
-    title: 'Edefyn',
-    tagline: <>Every game story.<br />One long thread.</>,
-    emblem: (
-      <svg className="emblem spin" viewBox="0 0 100 100" aria-hidden="true">
-        <g fill="currentColor">
-          {[0, 45, 90, 135, 180, 225, 270, 315].map((angle) => (
-            <path key={angle} d="M50 47C40 36 40 16 54 4c10 14 8 32-4 43Z" transform={`rotate(${angle} 50 50)`} />
-          ))}
-        </g>
-      </svg>
+    title: (
+      <>
+        <Image className="poster-mark" src="/projects/edefyn-mark.svg" alt="" width={400} height={400} />
+        Edefyn
+      </>
     ),
+    tagline: <>Every game story.<br />One long thread.</>,
     image: edefyn,
     alt: 'Edefyn homepage with the stories updated this week, the biggest news of the day, and upcoming release dates.',
     still: "What's confirmed, what's a rumor, what comes next.",

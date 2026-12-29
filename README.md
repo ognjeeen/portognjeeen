@@ -33,6 +33,6 @@ The `allowScripts` entry permits `unrs-resolver@1.12.2` to prepare its native bi
 - `components/AboutMe.tsx` contains the full biography as a screenplay page with five scenes, pencil marks from `components/ScriptMark.tsx`, and handwritten margin notes. All paragraphs remain visible without JavaScript. The resume link appears at the beginning and end.
 - `components/Education.tsx` contains work experience and education in reverse start-date order. The year tiles are generated from each entry's dates. Set an entry's `end` to `null` for a current role.
 - `components/CinemaMotion.tsx` runs every animation: film grain, dust in the projector beam, letters dropping onto signs, the reel change on project screenshots, the film strip drift, typed scene headings, pencil marks, the footage counter, poster tilt, and the scene index. It does nothing when the visitor prefers reduced motion, and the page is complete without it.
-- `public/resume.pdf` is the downloadable resume. Project images are in `public/projects`.
+- `public/resume.pdf` is the downloadable resume. Project images are in `public/projects`. `edefyn-mark.svg` is the original logo from the Edefyn repository; replace the file when the logo changes.
 - `app/globals.css` defines the palette, layout, animations, responsive rules, and keyboard focus styles.
 - `app/fonts` contains the font files and their licenses. `app/layout.tsx` loads the fonts and defines page metadata. `app/icon.svg` is the source for the portfolio favicon.

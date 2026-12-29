@@ -12,7 +12,6 @@
   --soft: #d8c6d3;
   --lavender: #d2bce8;
   --steel: #c8cee3;
-  --rose: #ff7ab0;
   --frost: #b5dbe4;
   --sheet: #fbf7f3;
   --sheet-ink: #2c2230;
@@ -97,8 +96,10 @@ svg { display: block; }
 .poster-tagline { font: 600 clamp(14px, 1.4vw, 17px)/1.25 var(--tile); letter-spacing: .02em; }
 .poster-title { align-self: center; font: 700 clamp(64px, 8.4vw, 118px)/.82 var(--tile); text-transform: uppercase; position: relative; z-index: 1; }
 .poster-edefyn .poster-title, .poster-widget .poster-title { font-size: clamp(52px, 6.6vw, 92px); }
+/* The Edefyn logo stays whole and in its own colors. It makes one full turn on hover, as on edefyn.com. */
+.poster-mark { width: 62%; height: auto; margin-bottom: clamp(18px, 2vw, 28px); }
+.poster:hover .poster-mark { rotate: 1turn; transition: rotate 1s cubic-bezier(.55, 0, .25, 1); }
 .emblem { position: absolute; right: -16%; bottom: 16%; width: 60%; aspect-ratio: 1; opacity: .18; }
-.poster-edefyn .emblem { color: var(--rose); opacity: .55; }
 .emblem-holes { fill: var(--lavender); }
 .emblem.spin { animation: spin 24s linear infinite; }
 @keyframes spin { to { rotate: 360deg; } }
