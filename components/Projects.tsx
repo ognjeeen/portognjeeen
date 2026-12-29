@@ -7,6 +7,9 @@ import gitcord from '@/public/projects/gitcord.png';
 import edefyn from '@/public/projects/edefyn.png';
 import movieTwist from '@/public/projects/movieTwist.png';
 import codexWidget from '@/public/projects/widget-native-4x.png';
+import relayIceCutter from '@/public/projects/cold-relay-ice-cutter.jpg';
+import relayFrozenDock from '@/public/projects/cold-relay-frozen-dock.jpg';
+import relayCoolingWells from '@/public/projects/cold-relay-cooling-wells.jpg';
 
 type Feature = {
   id: 'edefyn' | 'movie' | 'widget';
@@ -109,7 +112,7 @@ type Bill = {
   link?: { href: string; label: string };
 };
 
-// Projects without a screenshot: open-source contributions and work in progress.
+// Smaller posters: open-source contributions and work in progress.
 const bills: Bill[] = [
   {
     id: 'monocode',
@@ -146,6 +149,25 @@ const bills: Bill[] = [
     footer: 'Coming soon',
     description: 'A 3D wave shooter that runs in the browser, with a skill tree and weapon mods. Two-player co-op over WebSocket is in testing.',
     technologies: ['JavaScript', 'WebGL', 'Node.js', 'PostgreSQL'],
+  },
+];
+
+// In-game stills. The first one is shown large.
+const relayStills = [
+  {
+    image: relayIceCutter,
+    alt: 'Cold Relay in play: robots and drones close in under a giant orange and white ice-cutting wheel.',
+    sizes: '(max-width: 560px) 92vw, 730px',
+  },
+  {
+    image: relayFrozenDock,
+    alt: 'A cargo ship frozen into the ice at a dock, under a purple and turquoise sky.',
+    sizes: '(max-width: 560px) 46vw, 370px',
+  },
+  {
+    image: relayCoolingWells,
+    alt: 'Cold Relay in play: a squad of robots advances past tall blue ice crystals.',
+    sizes: '(max-width: 560px) 46vw, 370px',
   },
 ];
 
@@ -271,6 +293,21 @@ function BillEntry({ bill }: { bill: Bill }) {
   );
 }
 
+function RelayTeaser() {
+  return (
+    <figure className="screen teaser reveal" data-screen>
+      <div className="teaser-stills">
+        {relayStills.map((still) => (
+          <div className="screen-picture" key={still.alt}>
+            <Image src={still.image} alt={still.alt} fill sizes={still.sizes} />
+          </div>
+        ))}
+      </div>
+      <figcaption><span>A first look at Cold Relay.</span><span>Captured in the game</span></figcaption>
+    </figure>
+  );
+}
+
 export default function Projects() {
   return (
     <div className="wrap">
@@ -293,6 +330,7 @@ export default function Projects() {
         <div className="bill-list">
           {bills.map((bill) => <BillEntry bill={bill} key={bill.id} />)}
         </div>
+        <RelayTeaser />
       </section>
 
       <section className="archive" aria-labelledby="archive-title">

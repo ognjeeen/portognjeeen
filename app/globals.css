@@ -146,6 +146,10 @@ svg { display: block; }
 .poster-small .poster-tagline { font-size: 14px; }
 .poster-small .poster-title { font-size: 62px; }
 .bill .text-link { justify-self: start; }
+.teaser { margin-top: clamp(40px, 5vw, 64px); }
+.teaser-stills { display: grid; grid-template-columns: 2fr 1fr; gap: clamp(6px, 1vw, 12px); }
+.teaser-stills .screen-picture:first-child { grid-row: span 2; }
+.teaser-stills .screen-picture img { object-position: center; }
 
 /* Archive: a film strip */
 .archive { padding-bottom: clamp(80px, 10vw, 140px); }
@@ -257,6 +261,8 @@ svg { display: block; }
   .nav { gap: 18px; }
   .archive-list, .bill { grid-template-columns: 1fr; }
   .bill .poster-case { width: 200px; }
+  .teaser-stills { grid-template-columns: 1fr 1fr; }
+  .teaser-stills .screen-picture:first-child { grid-row: auto; grid-column: 1 / -1; }
   .filmography-item { grid-template-columns: 1fr; }
   .slug { grid-template-columns: 26px 1fr 26px; }
   .script-page { font-size: 14px; box-shadow: 4px 5px 0 -1px #e9dfe5, 4px 5px 0 0 #cfc0cb; }
