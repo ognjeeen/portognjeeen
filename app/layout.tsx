@@ -43,7 +43,7 @@ const pencil = localFont({
 export const metadata: Metadata = {
   title: 'Ognjen Marinković | Frontend Engineer',
   description:
-    'Frontend engineer in Novi Sad, Serbia. Explore MovieTwist, Codex Usage Widget, and my work with React and TypeScript.',
+    'Frontend engineer in Novi Sad, Serbia. Explore Edefyn, MovieTwist, Codex Usage Widget, and my work with React, Next.js, and TypeScript.',
 };
 
 export const viewport: Viewport = {

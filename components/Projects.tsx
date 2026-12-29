@@ -4,12 +4,12 @@ import Letterboard from './Letterboard';
 import propertyPulse from '@/public/projects/propertyPulse.png';
 import jokeis from '@/public/projects/jokeis.png';
 import gitcord from '@/public/projects/gitcord.png';
-import toExpressDo from '@/public/projects/toExpressDo.jpeg';
+import edefyn from '@/public/projects/edefyn.png';
 import movieTwist from '@/public/projects/movieTwist.png';
 import codexWidget from '@/public/projects/widget-native-4x.png';
 
 type Feature = {
-  id: 'movie' | 'widget';
+  id: 'edefyn' | 'movie' | 'widget';
   name: string;
   subtitle: string;
   title: ReactNode;
@@ -26,6 +26,30 @@ type Feature = {
 };
 
 const features: Feature[] = [
+  {
+    id: 'edefyn',
+    name: 'Edefyn',
+    subtitle: 'Gaming news, followed as stories',
+    title: 'Edefyn',
+    tagline: <>Every game story.<br />One long thread.</>,
+    emblem: (
+      <svg className="emblem spin" viewBox="0 0 100 100" aria-hidden="true">
+        <g fill="currentColor">
+          {[0, 45, 90, 135, 180, 225, 270, 315].map((angle) => (
+            <path key={angle} d="M50 47C40 36 40 16 54 4c10 14 8 32-4 43Z" transform={`rotate(${angle} 50 50)`} />
+          ))}
+        </g>
+      </svg>
+    ),
+    image: edefyn,
+    alt: 'Edefyn homepage with the stories updated this week, the biggest news of the day, and upcoming release dates.',
+    still: "What's confirmed, what's a rumor, what comes next.",
+    credit: 'Edefyn',
+    description: 'An automated gaming news platform that brings information from multiple sources into continuously updated stories. I founded it and run it on my own, with more than 1,500 articles published since October 2026.',
+    technologies: ['Next.js', 'TypeScript', 'Node.js', 'PostgreSQL', 'Prisma', 'OpenAI API'],
+    href: 'https://edefyn.com/',
+    action: 'Visit Edefyn',
+  },
   {
     id: 'movie',
     name: 'MovieTwist',
@@ -76,12 +100,72 @@ const features: Feature[] = [
   },
 ];
 
-const archivedProjects = [
+type Bill = {
+  id: 'monocode' | 'relay';
+  name: string;
+  subtitle: string;
+  title: ReactNode;
+  tagline: ReactNode;
+  emblem: ReactNode;
+  footer: string;
+  description: string;
+  technologies: string[];
+  link?: { href: string; label: string };
+};
+
+// Projects without a screenshot: open-source contributions and work in progress.
+const bills: Bill[] = [
+  {
+    id: 'monocode',
+    name: 'MonoCode',
+    subtitle: 'A supporting role in open source',
+    title: <>Mono<br />Code</>,
+    tagline: 'Your coding agents. One desktop.',
+    emblem: (
+      <svg className="emblem" viewBox="0 0 100 100" fill="none" stroke="currentColor" strokeWidth="11" aria-hidden="true">
+        <path d="m14 22 30 28-30 28M54 80h34" />
+      </svg>
+    ),
+    footer: 'Open source',
+    description: 'An open-source desktop app for working with AI coding agents. I contribute to its GitHub integrations, notification controls, and Windows-specific improvements.',
+    technologies: ['React', 'TypeScript', 'Rust', 'Tauri'],
+    link: {
+      href: 'https://github.com/hardbeat920/monocode/pulls?q=author:ognjeeen+is:merged',
+      label: 'See my merged PRs',
+    },
+  },
+  {
+    id: 'relay',
+    name: 'Cold Relay',
+    subtitle: 'In development',
+    title: <>Cold<br />Relay</>,
+    tagline: 'Hold the line. Wave after wave.',
+    emblem: (
+      <svg className="emblem" viewBox="0 0 100 100" fill="none" stroke="currentColor" strokeWidth="8" aria-hidden="true">
+        <circle cx="50" cy="50" r="8" fill="currentColor" />
+        <circle cx="50" cy="50" r="25" />
+        <circle cx="50" cy="50" r="44" />
+      </svg>
+    ),
+    footer: 'Coming soon',
+    description: 'A 3D wave shooter that runs in the browser, with a skill tree and weapon mods. Two-player co-op over WebSocket is in testing.',
+    technologies: ['JavaScript', 'WebGL', 'Node.js', 'PostgreSQL'],
+  },
+];
+
+type EarlierProject = {
+  name: string;
+  description: string;
+  technologies: string[];
+  href?: string;
+  image?: StaticImageData;
+};
+
+const earlierProjects: EarlierProject[] = [
   {
     name: 'PropertyPulse',
     href: 'https://property-pulse-jade.vercel.app/',
     image: propertyPulse,
-    alt: 'PropertyPulse property search',
     description: 'A rental application with property search, authentication, and listing management.',
     technologies: ['Next.js', 'React', 'Tailwind', 'MongoDB', 'Mongoose', 'NextAuth.js'],
   },
@@ -89,7 +173,6 @@ const archivedProjects = [
     name: 'Jokeis',
     href: 'https://jokeis.vercel.app/',
     image: jokeis,
-    alt: 'Jokeis joke sharing application',
     description: 'Jokes, likes, and conversations. Post as yourself or stay anonymous.',
     technologies: ['Next.js', 'React', 'Tailwind', 'MongoDB', 'Mongoose', 'NextAuth.js'],
   },
@@ -97,17 +180,13 @@ const archivedProjects = [
     name: 'GitCord',
     href: 'https://github.com/ognjeeen/gitcord',
     image: gitcord,
-    alt: 'GitCord integration project',
     description: 'A GitHub and Discord integration that brings every commit into the conversation.',
     technologies: ['Next.js', 'React', 'TypeScript', 'Tailwind'],
   },
   {
-    name: 'to-express-do',
-    href: 'https://github.com/ognjeeen/to-express-do',
-    image: toExpressDo,
-    alt: 'to-express-do API project',
-    description: 'A user management API and a chance to explore backend development with GitHub authentication.',
-    technologies: ['Express.js', 'Passport.js'],
+    name: 'Rent-a-car',
+    description: 'A full-stack rent-a-car platform, from the booking flow and vehicle availability to the admin side.',
+    technologies: ['Next.js', 'TypeScript', 'PostgreSQL', 'Prisma'],
   },
 ];
 
@@ -133,7 +212,7 @@ function FeatureFilm({ feature }: { feature: Feature }) {
   return (
     <article className="feature" aria-labelledby={`${feature.id}-title`}>
       <div className="poster-case reveal">
-        <div className={`poster ${widget ? 'poster-widget' : ''}`} data-tilt>
+        <div className={`poster poster-${feature.id}`} data-tilt>
           <p className="poster-tagline">{feature.tagline}</p>
           <p className="poster-title" aria-hidden="true">{feature.title}</p>
           {feature.emblem}
@@ -171,6 +250,31 @@ function FeatureFilm({ feature }: { feature: Feature }) {
   );
 }
 
+function BillEntry({ bill }: { bill: Bill }) {
+  return (
+    <article className="bill reveal" aria-labelledby={`${bill.id}-title`}>
+      <div className="poster-case">
+        <div className={`poster poster-small poster-${bill.id}`} data-tilt>
+          <p className="poster-tagline">{bill.tagline}</p>
+          <p className="poster-title" aria-hidden="true">{bill.title}</p>
+          {bill.emblem}
+          <div className="billing"><span className="large">{bill.footer}</span></div>
+        </div>
+      </div>
+      <div className="feature-meta">
+        <h3 id={`${bill.id}-title`}>{bill.name} <span>{bill.subtitle}</span></h3>
+        <p>{bill.description}</p>
+        <ul className="chips" aria-label="Technologies">
+          {bill.technologies.map((technology) => <li key={technology}>{technology}</li>)}
+        </ul>
+        {bill.link && (
+          <a className="text-link" href={bill.link.href} target="_blank" rel="noopener noreferrer">{bill.link.label}</a>
+        )}
+      </div>
+    </article>
+  );
+}
+
 export default function Projects() {
   return (
     <div className="wrap">
@@ -185,17 +289,29 @@ export default function Projects() {
         {features.map((feature) => <FeatureFilm feature={feature} key={feature.id} />)}
       </section>
 
+      <section className="also-showing" aria-labelledby="also-title">
+        <div className="section-heading">
+          <Letterboard className="sign" id="also-title" lines={['Also on the bill.']} />
+          <p>One open-source project I contribute to, and one game still in the making.</p>
+        </div>
+        <div className="bill-list">
+          {bills.map((bill) => <BillEntry bill={bill} key={bill.id} />)}
+        </div>
+      </section>
+
       <section className="archive" aria-labelledby="archive-title">
         <div className="section-heading">
           <Letterboard className="sign" id="archive-title" lines={['The earlier work.']} />
-          <p>Four archived projects, each a different experiment.</p>
+          <p>Four earlier projects, each a different experiment.</p>
         </div>
         <div className="film" aria-hidden="true">
           <div className="film-track">
             <div className="film-cell film-cell-blank">Start</div>
-            {archivedProjects.map((project, index) => (
-              <div className="film-cell" key={project.href}>
-                <Image src={project.image} alt="" fill sizes="(max-width: 650px) 220px, 330px" />
+            {earlierProjects.map((project, index) => (
+              <div className={`film-cell ${project.image ? '' : 'film-cell-blank'}`} key={project.name}>
+                {project.image
+                  ? <Image src={project.image} alt="" fill sizes="(max-width: 650px) 220px, 330px" />
+                  : project.name}
                 <span className="frame-number">{index + 1}A</span>
               </div>
             ))}
@@ -203,13 +319,17 @@ export default function Projects() {
           </div>
         </div>
         <div className="archive-list">
-          {archivedProjects.map((project, index) => (
-            <article className="archive-item reveal" key={project.href}>
+          {earlierProjects.map((project, index) => (
+            <article className="archive-item reveal" key={project.name}>
               <span className="frame-number-label">{index + 1}A</span>
-              <a className="archive-title" href={project.href} target="_blank" rel="noopener noreferrer">
-                <h3>{project.name}</h3>
-                <span className="archive-badge">Archived</span>
-              </a>
+              {project.href ? (
+                <a className="archive-title" href={project.href} target="_blank" rel="noopener noreferrer">
+                  <h3>{project.name}</h3>
+                  <span className="archive-badge">Archived</span>
+                </a>
+              ) : (
+                <div className="archive-title"><h3>{project.name}</h3></div>
+              )}
               <p>{project.description}</p>
               <p className="archive-tools">{project.technologies.join(', ')}</p>
             </article>
