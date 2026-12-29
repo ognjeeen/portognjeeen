@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="96 96 832 832" role="img" aria-labelledby="edefyn-icon-title">
+  <title id="edefyn-icon-title">Edefyn canonical mark</title>
+  <defs>
+    <path id="petal" d="M512 512C443 438 411 302 473 118C579 140 650 227 653 323C656 418 599 484 512 512Z"/>
+  </defs>
+  <g>
+    <use href="#petal" fill="#4B164C" transform="rotate(225 512 512)"/>
+    <use href="#petal" fill="#7137A8" transform="rotate(180 512 512)"/>
+    <use href="#petal" fill="#C22972" transform="rotate(135 512 512)"/>
+    <use href="#petal" fill="#ED5A8E" transform="rotate(90 512 512)"/>
+    <use href="#petal" fill="#7137A8" transform="rotate(45 512 512)"/>
+    <use href="#petal" fill="#C22972"/>
+    <use href="#petal" fill="#7137A8" transform="rotate(315 512 512)"/>
+    <use href="#petal" fill="#ED5A8E" transform="rotate(270 512 512)"/>
+  </g>
+</svg>

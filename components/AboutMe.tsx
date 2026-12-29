@@ -5,6 +5,7 @@ const scenes = [
   { id: 'first-spark', title: 'The first spark' },
   { id: 'day-job', title: 'The day job' },
   { id: 'beyond-browser', title: 'Beyond the browser' },
+  { id: 'breaking-news', title: 'Breaking news' },
   { id: 'off-the-clock', title: 'Off the clock' },
 ];
 
@@ -106,13 +107,20 @@ export default function AboutMe() {
                 useful pieces to give subagents better context.
               </p>
               <p>
-                I&apos;ve also started contributing more to open source and
-                maintaining my own projects. One of them is{' '}
+                I build my own projects with AI coding agents, and I also
+                contribute to{' '}
+                <a href="https://github.com/hardbeat920/monocode" target="_blank" rel="noopener noreferrer">MonoCode</a>,
+                an open-source desktop app made for working with them. My part
+                there is mostly GitHub integrations, notification controls, and
+                Windows-specific improvements.
+              </p>
+              <p>
+                On the other side of open source, I maintain{' '}
                 <a href="https://codex-usage-widget.ognjen-marinkovic.chatgpt.site/" target="_blank" rel="noopener noreferrer">Codex Usage Widget</a>,
                 a small open-source Windows widget I built with C#, .NET, and WPF to
                 keep track of Codex subscription usage on the desktop and taskbar.
                 What started as something I made for myself ended up reaching a few
-                hundred downloads and brought me into the other side of development
+                hundred downloads and brought me into another part of development
                 as well, receiving feedback, handling issues, reviewing
                 contributions, and seeing other people actually use something I
                 built. That part has been especially fun!
@@ -124,15 +132,34 @@ export default function AboutMe() {
             </aside>
           </section>
 
+          <section className="scene" id="breaking-news" aria-labelledby="breaking-news-title" data-scene>
+            <SceneHeading number={4} id="breaking-news" />
+            <div className="scene-body">
+              <p>
+                I like taking a product from the first idea to something people
+                actually use, and the biggest one so far is{' '}
+                <a href="https://edefyn.com/" target="_blank" rel="noopener noreferrer">Edefyn</a>,
+                a gaming news platform I founded and run on my own. It brings
+                information from multiple sources into stories that keep
+                updating, and it has published <ScriptMark>more than 1,500 articles</ScriptMark> since
+                October 2026.
+              </p>
+            </div>
+          </section>
+
           <section className="scene" id="off-the-clock" aria-labelledby="off-the-clock-title" data-scene>
-            <SceneHeading number={4} id="off-the-clock" />
+            <SceneHeading number={5} id="off-the-clock" />
             <div className="scene-body">
               <p>
                 Another project close to my heart is{' '}
                 <a href="https://movie-twist.com/" target="_blank" rel="noopener noreferrer">MovieTwist</a>, a
                 Next.js app that helps you decide what to watch from your own
                 selection of movies. At one point, more than 1,000 people tried it
-                in a month! I&apos;m a big movie lover and book lover, and a Formula
+                in a month! I&apos;m also making Cold Relay, a 3D wave shooter that
+                runs in the browser and is still in development.
+              </p>
+              <p>
+                I&apos;m a big movie lover and book lover, and a Formula
                 1 and MotoGP fan. In short, just happy to be here and <ScriptMark>do what I
                 love!</ScriptMark> 😊
               </p>
