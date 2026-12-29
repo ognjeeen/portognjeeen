@@ -245,6 +245,7 @@ svg { display: block; }
 @media (max-width: 900px) {
   .feature { grid-template-columns: 1fr; }
   .feature .poster-case { width: min(100%, 380px); }
+  .poster-edefyn .poster-title { font-size: clamp(76px, 22vw, 108px); }
   .archive-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .about-layout { grid-template-columns: 1fr; }
   .about-index { position: static; }
